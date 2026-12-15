@@ -1,0 +1,1844 @@
+[
+ {
+  "module": "_unresolved/01841f7916ce8990ebaa2005",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3435
+ },
+ {
+  "module": "_unresolved/04a4ffdddf49f930302d66f0",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6910
+ },
+ {
+  "module": "_unresolved/05344d87f5ff9979169e428e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 653
+ },
+ {
+  "module": "_unresolved/0596e7057933ed1f4ec8e74e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1052
+ },
+ {
+  "module": "_unresolved/0a8fb02ece99aa00531fffc9",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 727
+ },
+ {
+  "module": "_unresolved/0e3ef654783362d759f0a11c",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1967
+ },
+ {
+  "module": "_unresolved/0eccb92e97613e3001773e5a",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 549
+ },
+ {
+  "module": "_unresolved/12ba7a983f8f75caeb27499d",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 170
+ },
+ {
+  "module": "_unresolved/12c9e1ab6f8fc9e3a700fbed",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3182
+ },
+ {
+  "module": "_unresolved/12f8ce08c10617bcc358c102",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1703
+ },
+ {
+  "module": "_unresolved/130384d5d027aefa9ea8fde9",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 451
+ },
+ {
+  "module": "_unresolved/1332aa40ca0fcbbd586bcf5e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 150
+ },
+ {
+  "module": "_unresolved/15e2357055286b5f4b812540",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 488
+ },
+ {
+  "module": "_unresolved/18197f78efbe20fbd6dd0cd6",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 451
+ },
+ {
+  "module": "_unresolved/18526bb0fe21784a857bacd2",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1853
+ },
+ {
+  "module": "_unresolved/1c562b5924f5103f0640a4c7",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 759
+ },
+ {
+  "module": "_unresolved/1da260bf3f8b30ef8d4b1c5e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1021
+ },
+ {
+  "module": "_unresolved/1db22d0a6a49647dc281ee05",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 230
+ },
+ {
+  "module": "_unresolved/20d47e6ade2a36799b52d1c9",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 271
+ },
+ {
+  "module": "_unresolved/2130f5bdd6a7a464b05a72e6",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2161
+ },
+ {
+  "module": "_unresolved/2134335a4749bb9be0819693",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 662
+ },
+ {
+  "module": "_unresolved/2235e77043acb88d1464f767",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5731
+ },
+ {
+  "module": "_unresolved/240f72012a027ef6335ff809",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3115
+ },
+ {
+  "module": "_unresolved/249fe96bb15ee088daa290e4",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 62865
+ },
+ {
+  "module": "_unresolved/26f1452f0562c8f69cea660d",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2592
+ },
+ {
+  "module": "_unresolved/2820276dbafbccb740f37754",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 423
+ },
+ {
+  "module": "_unresolved/28ed73f7010d6916650915dc",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1184
+ },
+ {
+  "module": "_unresolved/29962c972e71f2814516e710",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 330
+ },
+ {
+  "module": "_unresolved/2b5fcb367b340898b808d572",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 418
+ },
+ {
+  "module": "_unresolved/2c7aa28fab5d14f6dee2d49f",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9318
+ },
+ {
+  "module": "_unresolved/2ceda6583722a5bc7213c49e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5345
+ },
+ {
+  "module": "_unresolved/2fe4c76c7914e326cc72c2e7",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1462
+ },
+ {
+  "module": "_unresolved/33d6e7d17c8965357d258dd3",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 642
+ },
+ {
+  "module": "_unresolved/340b2a9226a0d6754ff90be7",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 18775
+ },
+ {
+  "module": "_unresolved/34f06bffb2e2cb599cc5e0fb",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1109
+ },
+ {
+  "module": "_unresolved/36ee898f196c5de09aa77b23",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6710
+ },
+ {
+  "module": "_unresolved/376ba2a30e262b3775113a20",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1469
+ },
+ {
+  "module": "_unresolved/385e4666e8954fa783d7aff7",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6806
+ },
+ {
+  "module": "_unresolved/38872cba4801a08aff7d6c09",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 628
+ },
+ {
+  "module": "_unresolved/39010812d112c8e34aaa79ee",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 379
+ },
+ {
+  "module": "_unresolved/3a7b439dda8bf43c8997161d",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3440
+ },
+ {
+  "module": "_unresolved/3aa87dfb3a73984aef05197b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 266
+ },
+ {
+  "module": "_unresolved/4551fe6c07f61fc7ec3a249e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1962
+ },
+ {
+  "module": "_unresolved/459f2f4d951563cdf3d47d73",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2830
+ },
+ {
+  "module": "_unresolved/46a7fee1822d2d12d3ac21c1",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2444
+ },
+ {
+  "module": "_unresolved/47093249f60a0d58b370857c",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 438
+ },
+ {
+  "module": "_unresolved/47d5039f4bf948148c524026",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1609
+ },
+ {
+  "module": "_unresolved/49de93b0eaed116a79e38185",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2043
+ },
+ {
+  "module": "_unresolved/4ba917e39e2909608cac380c",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 260
+ },
+ {
+  "module": "_unresolved/4bc2049b01e504db87e59057",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9518
+ },
+ {
+  "module": "_unresolved/4e0ea8b8bbe9fad9f78f0283",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 12713
+ },
+ {
+  "module": "_unresolved/4f042c3274fb92c1b4b25577",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3210
+ },
+ {
+  "module": "_unresolved/4f9bc825a91f3b49145dcca8",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 896
+ },
+ {
+  "module": "_unresolved/51181438993374c7ce13bcb1",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 391
+ },
+ {
+  "module": "_unresolved/54ac2f4920460e1fb01d8fa3",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 143
+ },
+ {
+  "module": "_unresolved/5527bc55819df6cba15c7650",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2064
+ },
+ {
+  "module": "_unresolved/552caf87480a7190bcf5b592",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5592
+ },
+ {
+  "module": "_unresolved/5626a69fda20335f43244eb1",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8223
+ },
+ {
+  "module": "_unresolved/5b855a5429a0f9f765a33fd4",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1443
+ },
+ {
+  "module": "_unresolved/60fb3b772235f5860af91116",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 974
+ },
+ {
+  "module": "_unresolved/6205c00e6427479daf41c9d4",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2969
+ },
+ {
+  "module": "_unresolved/6292e5e33970ee989de00d31",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 415
+ },
+ {
+  "module": "_unresolved/63af5b2a2fc946b1889ec8c8",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 169
+ },
+ {
+  "module": "_unresolved/63fd6a5bd29fcbc5ddfdf13d",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1024
+ },
+ {
+  "module": "_unresolved/69ab200c7fab1b40fdfdb569",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 514
+ },
+ {
+  "module": "_unresolved/6a450d864a4a7428f83d7dd3",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3252
+ },
+ {
+  "module": "_unresolved/6d1596c75dfefc20f554b94e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1669
+ },
+ {
+  "module": "_unresolved/724653917533c8748a220f57",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5230
+ },
+ {
+  "module": "_unresolved/729868b2cebf4e8f54d98d85",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6090
+ },
+ {
+  "module": "_unresolved/73ee4f8090b6891e6ab83849",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 244
+ },
+ {
+  "module": "_unresolved/76a2e38944424512a4ad5a8f",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 586
+ },
+ {
+  "module": "_unresolved/76d4243601ff4523ed2f9d47",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 194
+ },
+ {
+  "module": "_unresolved/770567d4abfaba9dbf6630a2",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 915
+ },
+ {
+  "module": "_unresolved/7761b6229ffda19fc2740694",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 18378
+ },
+ {
+  "module": "_unresolved/77e1e74829101261c2d5d940",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 127
+ },
+ {
+  "module": "_unresolved/781b23f2a8740565aa1f413d",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 466
+ },
+ {
+  "module": "_unresolved/7ade100aaff4e636a0cbc3da",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2262
+ },
+ {
+  "module": "_unresolved/7ae9925e6fc846cd551122ab",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 484
+ },
+ {
+  "module": "_unresolved/7eb61bd898ca293d7f33bd5b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7296
+ },
+ {
+  "module": "_unresolved/7fce1b08eda00cdd70b129ce",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2860
+ },
+ {
+  "module": "_unresolved/82452123a9fdb6e38e43361b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6653
+ },
+ {
+  "module": "_unresolved/83b6e75ff81a7e0a5385672c",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6304
+ },
+ {
+  "module": "_unresolved/8a40b2415f4e09a594fb3b2a",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 736
+ },
+ {
+  "module": "_unresolved/948c3c81548c55fb1f010041",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2109
+ },
+ {
+  "module": "_unresolved/9583fb95347546e44732dc7e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 152
+ },
+ {
+  "module": "_unresolved/959f6d0f36ebeeaca6b865bc",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3450
+ },
+ {
+  "module": "_unresolved/96355805d34abaa900200002",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6070
+ },
+ {
+  "module": "_unresolved/996c0882d201e7bb0a512f28",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 148
+ },
+ {
+  "module": "_unresolved/9bfbe0e5a336cbd99092f19a",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1051
+ },
+ {
+  "module": "_unresolved/a232e03075775484dd6f0092",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 559
+ },
+ {
+  "module": "_unresolved/a248e3ab3af9e2f1e8eb0d7a",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3282
+ },
+ {
+  "module": "_unresolved/a55ed1a301ea43a46d35c1a9",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3296
+ },
+ {
+  "module": "_unresolved/ac99b91222ce92403c8f5915",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 14398
+ },
+ {
+  "module": "_unresolved/acdf82160cb13e78ca715f4b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4852
+ },
+ {
+  "module": "_unresolved/b224856d54a28280ce9c618f",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 833
+ },
+ {
+  "module": "_unresolved/b4087ce04298737e560204c1",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2177
+ },
+ {
+  "module": "_unresolved/b4f1b6e22a7294b800bcdaf1",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2139
+ },
+ {
+  "module": "_unresolved/b77310997c8659fd7ae7e52b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1044
+ },
+ {
+  "module": "_unresolved/ba281d98662e0afe8d5636b3",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 400
+ },
+ {
+  "module": "_unresolved/babfdf5868607d001a69330c",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 488
+ },
+ {
+  "module": "_unresolved/c30e34148f122ffdd4d7df78",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1646
+ },
+ {
+  "module": "_unresolved/c4e15e7f7826c95d1d01965b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5080
+ },
+ {
+  "module": "_unresolved/c8f3f2352d48a10a0584fea9",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1821
+ },
+ {
+  "module": "_unresolved/c901d94dc422711e76587739",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 525
+ },
+ {
+  "module": "_unresolved/dab5a94c4e9b0f9c64fbcd3e",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 657
+ },
+ {
+  "module": "_unresolved/dc233cc6c9c48ff398b8ee17",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 493
+ },
+ {
+  "module": "_unresolved/dce9d5e6280720c8ae59e46a",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7186
+ },
+ {
+  "module": "_unresolved/e021a6e0a52a671751ec2e13",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3637
+ },
+ {
+  "module": "_unresolved/e1218843da3e21fbf28ad990",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1481
+ },
+ {
+  "module": "_unresolved/e14cc54b368d3cc5a063f113",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4967
+ },
+ {
+  "module": "_unresolved/e6016a61f85acb84e96fed3b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 835
+ },
+ {
+  "module": "_unresolved/ea76163641580df1b25ac018",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 664
+ },
+ {
+  "module": "_unresolved/ece2fc33ad702e523a1f0686",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 675
+ },
+ {
+  "module": "_unresolved/f1686711c923bced802c535f",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9335
+ },
+ {
+  "module": "_unresolved/f207ac2d9fc41a0da5999a91",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5040
+ },
+ {
+  "module": "_unresolved/f44d6f70eb4de2babb4d0e1a",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 497
+ },
+ {
+  "module": "_unresolved/f8acd62c40367cfc86a3b44b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 567
+ },
+ {
+  "module": "_unresolved/fc8eb5295e5eb3a24321f50b",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 159
+ },
+ {
+  "module": "_unresolved/fc95923f1c173c00ca5268fd",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1353
+ },
+ {
+  "module": "_unresolved/ffc046602718fcf382897a09",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 489
+ },
+ {
+  "module": "mkcards/android_security_bridge",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 342
+ },
+ {
+  "module": "mkcards/app_monitor",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3418
+ },
+ {
+  "module": "mkcards/application/change_batch_passwords",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1700
+ },
+ {
+  "module": "mkcards/application/change_batch_username_edges",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 25099
+ },
+ {
+  "module": "mkcards/application/expired_um_delete",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 691
+ },
+ {
+  "module": "mkcards/application/platform_document_service",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 286
+ },
+ {
+  "module": "mkcards/application/platform_security_service",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 364
+ },
+ {
+  "module": "mkcards/application/provision_batch",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1058
+ },
+ {
+  "module": "mkcards/application/render_batch_pdf",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1389
+ },
+ {
+  "module": "mkcards/client_integration/client_file_transport",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6316
+ },
+ {
+  "module": "mkcards/client_integration/cloud_file_transport",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9319
+ },
+ {
+  "module": "mkcards/client_integration/config",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 36116
+ },
+ {
+  "module": "mkcards/config",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1871
+ },
+ {
+  "module": "mkcards/core/runtime",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4372
+ },
+ {
+  "module": "mkcards/domain/entities",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 477
+ },
+ {
+  "module": "mkcards/domain/enums",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 467
+ },
+ {
+  "module": "mkcards/infra/access_policy",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 846
+ },
+ {
+  "module": "mkcards/infra/android_app_updater",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3915
+ },
+ {
+  "module": "mkcards/infra/android_background_operation",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4126
+ },
+ {
+  "module": "mkcards/infra/android_biometric",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 11485
+ },
+ {
+  "module": "mkcards/infra/android_persistent_export",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4011
+ },
+ {
+  "module": "mkcards/infra/app_updates",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5745
+ },
+ {
+  "module": "mkcards/infra/client_api_access",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 46158
+ },
+ {
+  "module": "mkcards/infra/cloud_device_relay",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9232
+ },
+ {
+  "module": "mkcards/infra/customer_device_identity",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2060
+ },
+ {
+  "module": "mkcards/infra/customer_hardware_binding",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1894
+ },
+ {
+  "module": "mkcards/infra/free_quota_ledger",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 22661
+ },
+ {
+  "module": "mkcards/infra/mikrotik",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4450
+ },
+ {
+  "module": "mkcards/infra/mikrotik/backends/factory",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 870
+ },
+ {
+  "module": "mkcards/infra/mikrotik/backends/hotspot_local",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 629
+ },
+ {
+  "module": "mkcards/infra/mikrotik/backends/usermanager",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8482
+ },
+ {
+  "module": "mkcards/infra/mikrotik/cloud_hotspot_pages",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7171
+ },
+ {
+  "module": "mkcards/infra/mikrotik/cloud_router_config",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7340
+ },
+ {
+  "module": "mkcards/infra/mikrotik/hotspot_login",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2467
+ },
+ {
+  "module": "mkcards/infra/mikrotik/hotspot_maintenance",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2796
+ },
+ {
+  "module": "mkcards/infra/mikrotik/hotspot_page_manager",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2047
+ },
+ {
+  "module": "mkcards/infra/mikrotik/hotspot_plan_sync",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3771
+ },
+ {
+  "module": "mkcards/infra/mikrotik/hotspot_user_sync",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3155
+ },
+ {
+  "module": "mkcards/infra/mikrotik/hotspot_wallet_feature",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 22737
+ },
+ {
+  "module": "mkcards/infra/mikrotik/manual_ping",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8650
+ },
+ {
+  "module": "mkcards/infra/mikrotik/netwatch_devices",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 18370
+ },
+ {
+  "module": "mkcards/infra/mikrotik/netwatch_telegram",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7074
+ },
+ {
+  "module": "mkcards/infra/mikrotik/radius_config",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2837
+ },
+ {
+  "module": "mkcards/infra/mikrotik/routeros_api",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9117
+ },
+ {
+  "module": "mkcards/infra/mikrotik/routeros_version",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2347
+ },
+ {
+  "module": "mkcards/infra/mikrotik/temporary_ftp_firewall",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 11149
+ },
+ {
+  "module": "mkcards/infra/mikrotik/user_manager_v6",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1348
+ },
+ {
+  "module": "mkcards/infra/mikrotik/user_manger_v7",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8211
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_api_expiry",
+  "status": "failed",
+  "unsupported": 0,
+  "bytes": 86
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_capabilities",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 31635
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_compat",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3789
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_incremental",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5098
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_profiles",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6042
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_strategies",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1035
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_v6_snapshot",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 26327
+ },
+ {
+  "module": "mkcards/infra/mikrotik/usermanager_v7_snapshot",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 22038
+ },
+ {
+  "module": "mkcards/infra/platform_device",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3533
+ },
+ {
+  "module": "mkcards/infra/platform_document",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1826
+ },
+ {
+  "module": "mkcards/infra/platform_link",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8962
+ },
+ {
+  "module": "mkcards/infra/platform_security",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3538
+ },
+ {
+  "module": "mkcards/infra/printing/system_printer",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 329
+ },
+ {
+  "module": "mkcards/infra/rendering/_protected_layout_py",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 728
+ },
+ {
+  "module": "mkcards/infra/rendering/card_image_processing",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9856
+ },
+ {
+  "module": "mkcards/infra/rendering/pdf_output_preferences",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3384
+ },
+ {
+  "module": "mkcards/infra/rendering/preview_image_source",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5435
+ },
+ {
+  "module": "mkcards/infra/rendering/protected_layout",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2130
+ },
+ {
+  "module": "mkcards/infra/rendering/protected_render_payload",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 903
+ },
+ {
+  "module": "mkcards/infra/rendering/reportlab_renderer",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 27304
+ },
+ {
+  "module": "mkcards/infra/storage/cloud_router_profiles",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2210
+ },
+ {
+  "module": "mkcards/infra/storage/db",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1799
+ },
+ {
+  "module": "mkcards/infra/storage/local_backup",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 35178
+ },
+ {
+  "module": "mkcards/infra/storage/models",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 31596
+ },
+ {
+  "module": "mkcards/infra/storage/repositories",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 15227
+ },
+ {
+  "module": "mkcards/infra/storage/secret_store",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9465
+ },
+ {
+  "module": "mkcards/infra/storage/secure_db",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 915
+ },
+ {
+  "module": "mkcards/infra/storage/token_store",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2509
+ },
+ {
+  "module": "mkcards/infra/storage/um_accounting_ledger",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5995
+ },
+ {
+  "module": "mkcards/infra/storage/uow",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6424
+ },
+ {
+  "module": "mkcards/infra/storage/urgent_cards",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 10007
+ },
+ {
+  "module": "mkcards/infra/subscriptions/access",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2032
+ },
+ {
+  "module": "mkcards/infra/text_encoding",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7150
+ },
+ {
+  "module": "mkcards/infra/urgent_card_access",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8041
+ },
+ {
+  "module": "mkcards/infra/windows_app_updater",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 9284
+ },
+ {
+  "module": "mkcards/logging_setup",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2501
+ },
+ {
+  "module": "mkcards/native/loader_bridge",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1188
+ },
+ {
+  "module": "mkcards/ports/platform_device",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 267
+ },
+ {
+  "module": "mkcards/ports/platform_document",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 324
+ },
+ {
+  "module": "mkcards/ports/platform_link",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 262
+ },
+ {
+  "module": "mkcards/ports/platform_security",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 504
+ },
+ {
+  "module": "mkcards/ports/printer",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 430
+ },
+ {
+  "module": "mkcards/ports/renderer",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 720
+ },
+ {
+  "module": "mkcards/ports/repositories",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 11236
+ },
+ {
+  "module": "mkcards/ports/voucher_backend",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6789
+ },
+ {
+  "module": "mkcards/protected_imports",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2791
+ },
+ {
+  "module": "mkcards/runtime_bootstrap",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1938
+ },
+ {
+  "module": "mkcards/security",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4755
+ },
+ {
+  "module": "mkcards/security/crypto",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2948
+ },
+ {
+  "module": "mkcards/security/guard_risk",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 383
+ },
+ {
+  "module": "mkcards/security/guard_runtime",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5303
+ },
+ {
+  "module": "mkcards/security/guard_service",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1108
+ },
+ {
+  "module": "mkcards/security_bridge/protected_payload_local_share",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 505
+ },
+ {
+  "module": "mkcards/security_bridge/runtime_profile_embedded",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2302
+ },
+ {
+  "module": "mkcards/security_bridge/windows_build_identity",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 250
+ },
+ {
+  "module": "mkcards/security_guard",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 29005
+ },
+ {
+  "module": "mkcards/security_runtime",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 18523
+ },
+ {
+  "module": "mkcards/startup_diagnostics",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 5024
+ },
+ {
+  "module": "mkcards/trust/module_gate",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1087
+ },
+ {
+  "module": "mkcards/trust/orchestrator",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3528
+ },
+ {
+  "module": "mkcards/trust/remote_trust",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 7046
+ },
+ {
+  "module": "mkcards/ui_flet/accounting_snapshot",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 14146
+ },
+ {
+  "module": "mkcards/ui_flet/app",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 748
+ },
+ {
+  "module": "mkcards/ui_flet/app_update_prompt",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1882
+ },
+ {
+  "module": "mkcards/ui_flet/batches_presenter",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1586
+ },
+ {
+  "module": "mkcards/ui_flet/business_feature_controls",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 954
+ },
+ {
+  "module": "mkcards/ui_flet/button_loading",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3052
+ },
+ {
+  "module": "mkcards/ui_flet/controller",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 364736
+ },
+ {
+  "module": "mkcards/ui_flet/controller_pages",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1244
+ },
+ {
+  "module": "mkcards/ui_flet/country_dialing",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1096
+ },
+ {
+  "module": "mkcards/ui_flet/dashboard_announcement",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3232
+ },
+ {
+  "module": "mkcards/ui_flet/dashboard_snapshot",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2096
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 534
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_batch_password_mode",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1277
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_batch_username_edges",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8897
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_create_batch",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 823
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_hotspot_consumption_limits",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 858
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_missing_um_cards",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 679
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_plan",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 799
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_router",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1511
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_router_reboot",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 537
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_selected_um_repairs",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1276
+ },
+ {
+  "module": "mkcards/ui_flet/dialogs_single_card_service",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1267
+ },
+ {
+  "module": "mkcards/ui_flet/i18n",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 386
+ },
+ {
+  "module": "mkcards/ui_flet/layout_diagnostics",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2573
+ },
+ {
+  "module": "mkcards/ui_flet/navigation",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 646
+ },
+ {
+  "module": "mkcards/ui_flet/navigation_logger",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2855
+ },
+ {
+  "module": "mkcards/ui_flet/netwatch_aliases",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1882
+ },
+ {
+  "module": "mkcards/ui_flet/netwatch_browser",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1833
+ },
+ {
+  "module": "mkcards/ui_flet/netwatch_contact",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1414
+ },
+ {
+  "module": "mkcards/ui_flet/netwatch_inventory",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 10576
+ },
+ {
+  "module": "mkcards/ui_flet/netwatch_neighbor_entry",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1250
+ },
+ {
+  "module": "mkcards/ui_flet/netwatch_vlan_report",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 18173
+ },
+ {
+  "module": "mkcards/ui_flet/page_update_batch",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2246
+ },
+ {
+  "module": "mkcards/ui_flet/reference_data",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 891
+ },
+ {
+  "module": "mkcards/ui_flet/searchable_selection",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1605
+ },
+ {
+  "module": "mkcards/ui_flet/settings_store",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1383
+ },
+ {
+  "module": "mkcards/ui_flet/startup_bootstrap",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 738
+ },
+ {
+  "module": "mkcards/ui_flet/state",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 26786
+ },
+ {
+  "module": "mkcards/ui_flet/um_sync_policy",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 466
+ },
+ {
+  "module": "mkcards/ui_flet/views/accounting",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 14829
+ },
+ {
+  "module": "mkcards/ui_flet/views/batches",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1468
+ },
+ {
+  "module": "mkcards/ui_flet/views/customer_entry",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3668
+ },
+ {
+  "module": "mkcards/ui_flet/views/dashboard_content",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 369
+ },
+ {
+  "module": "mkcards/ui_flet/views/dashboard_sections",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 708
+ },
+ {
+  "module": "mkcards/ui_flet/views/dashboard_sections/mikrotik_management",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1632
+ },
+ {
+  "module": "mkcards/ui_flet/views/dashboard_sections/router_panel",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 10830
+ },
+ {
+  "module": "mkcards/ui_flet/views/excel_voucher_import",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4066
+ },
+ {
+  "module": "mkcards/ui_flet/views/expenses",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 274
+ },
+ {
+  "module": "mkcards/ui_flet/views/expenses_sections/page",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2680
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_accounting",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4934
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_actives",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2680
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_add_cards",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 710
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_add_cards/constants",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 904
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_pages",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3537
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_reports",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 4845
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_system",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1301
+ },
+ {
+  "module": "mkcards/ui_flet/views/hotspot_tabs",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 659
+ },
+ {
+  "module": "mkcards/ui_flet/views/login_sections",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 810
+ },
+ {
+  "module": "mkcards/ui_flet/views/main",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 10014
+ },
+ {
+  "module": "mkcards/ui_flet/views/pagination_controls",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1033
+ },
+ {
+  "module": "mkcards/ui_flet/views/plans",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 655
+ },
+ {
+  "module": "mkcards/ui_flet/views/runtime_security_blocked",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 355
+ },
+ {
+  "module": "mkcards/ui_flet/views/security_lock",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 969
+ },
+ {
+  "module": "mkcards/ui_flet/views/settings",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2869
+ },
+ {
+  "module": "mkcards/ui_flet/views/settings_tabs",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 827
+ },
+ {
+  "module": "mkcards/ui_flet/views/splash",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2312
+ },
+ {
+  "module": "mkcards/ui_flet/views/urgent_cards",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 8378
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_activation_tracking",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 521
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_add_cards",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 436
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_advanced",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 446
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_device_reports",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1644
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_ip_bindings",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 969
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_reports",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 2247
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_system",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6989
+ },
+ {
+  "module": "mkcards/ui_flet/views/usermanager_tabs",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 1909
+ },
+ {
+  "module": "mkcards/ui_flet/wallet_theme",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 10245
+ },
+ {
+  "module": "mkcards/windows_bundle_integrity",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 3814
+ },
+ {
+  "module": "mkcards/windows_opaque_imports",
+  "status": "ok",
+  "unsupported": 0,
+  "bytes": 6654
+ }
+]

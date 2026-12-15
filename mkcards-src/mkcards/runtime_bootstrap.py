@@ -1,0 +1,53 @@
+# Source Generated with Decompyle++
+# File: runtime_bootstrap.pyc (Python 3.12)
+
+from __future__ import annotations
+import base64
+import hashlib
+import importlib.resources as importlib
+import json
+import os
+from pathlib import Path
+from typing import Any
+from cryptography.hazmat.primitives import serialization
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+_PROFILE_NAME = 'runtime_profile.json'
+_RELEASE_PROFILES = frozenset({
+    'prod',
+    'release',
+    'production'})
+_PRODUCTION_FIXED_ENV = {
+    'MKCARDS_BUILD_PROFILE': 'production',
+    'BUILD_PROFILE': 'production',
+    'MKCARDS_CLIENT_API_SEND_BUILD_INFO': '1',
+    'SECURITY_GUARD_ENABLED': '1',
+    'MKCARDS_SECURITY_GUARD_ENABLED': '1' }
+_PRODUCTION_POLICY_ALIASES = frozenset({
+    'MKCARDS_API_BASE_URL',
+    'MKCARDS_API_TLS_CA_CERT_PEM',
+    'MKCARDS_API_DEFAULT_BASE_URL',
+    'MKCARDS_API_DEFAULT_TLS_PINS',
+    'MKCARDS_TRUSTED_PACKAGE_NAMES',
+    'MKCARDS_API_ALLOW_PRIVATE_HTTP',
+    'MKCARDS_TRUSTED_SIGNER_DIGESTS',
+    'MKCARDS_API_DEFAULT_TLS_SPKI_PINS',
+    'MKCARDS_RUNTIME_PROFILE_PUBLIC_KEY',
+    'MKCARDS_API_DEFAULT_TLS_CA_CERT_PEM',
+    'MKCARDS_WINDOWS_TRUSTED_EXE_SHA256S',
+    'MKCARDS_WINDOWS_EXPECTED_CERT_SHA256',
+    'MKCARDS_WINDOWS_EXPECTED_EXE_SHA256S',
+    'MKCARDS_CLIENT_API_ALLOW_PRIVATE_HTTP',
+    'MKCARDS_ANDROID_EXPECTED_PACKAGE_NAMES',
+    'MKCARDS_ANDROID_EXPECTED_SIGNER_SHA256',
+    'MKCARDS_WINDOWS_TRUSTED_SIGNER_SHA256S',
+    'MKCARDS_ANDROID_EXPECTED_SIGNER_SHA256S'})
+_RUNTIME_OBSERVATION_ENV_KEYS = frozenset({
+    'MKCARDS_ANDROID_PACKAGE_NAME'})
+_BLOCKED_RUNTIME_ENV_KEYS = frozenset({
+    'MKCARDS_API_ALLOW_PRIVATE_HTTP',
+    'MKCARDS_CLIENT_API_ALLOW_PRIVATE_HTTP',
+    'MKCARDS_CLIENT_API_REQUEST_HASH_KEY_ID',
+    'MKCARDS_CLIENT_API_REQUEST_HASH_SECRET',
+    'MKCARDS_CLIENT_API_REQUEST_PROOF_KEY_ID',
+    'MKCARDS_CLIENT_API_REQUEST_PROOF_SECRET'})
+# WARNING: Decompyle incomplete
